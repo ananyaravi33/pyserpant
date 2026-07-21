@@ -1,32 +1,99 @@
-## PYSERPANT
+# PySerpant
 
-This is a Snake Game I built using Python and Pygame while learning how core programming concepts come together in a real project.
+PySerpant is a simple Snake Game built using Python and Pygame. I created this project while learning the fundamentals of Python game development and object-oriented programming. Building this game helped me understand how core programming concepts come together in a real application.
 
-It’s based on the classic snake game — you control the snake, collect food to grow longer, and try to avoid crashing into the walls or yourself.
-
----
-
-## What the Game Does:
-
-- Lets you control the snake using keyboard input  
-- The snake grows each time it eats food  
-- Tracks your score as you play  
-- Ends the game if the snake hits a wall or itself  
+The objective is simple: control the snake, collect food to grow longer, and avoid colliding with the walls or yourself.
 
 ---
 
-## Built with:
-- Python  
-- Pygame  
-- Object-Oriented Programming (OOP) concepts  
-- Game loop and event handling  
-- Basic collision detection logic
+## Features
+
+- Control the snake using the arrow keys
+- Score tracking during gameplay
+- Snake grows after eating food
+- Collision detection with walls and the snake's body
+- Simple and easy-to-read code structure
+
 ---
 
-## Markdown:
-- Keyboard input handling
-## How to Run:
+## Technologies Used
 
-1. Clone this repository  
-   ```bash
-   git clone https://github.com/bnashritha22/snake-game.git
+- Python
+- Pygame
+
+---
+
+## Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/ananyaravi33/pyserpant.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd pyserpant
+```
+
+### Install the required dependency
+
+```bash
+pip install pygame
+```
+
+### Run the game
+
+```bash
+python main.py
+```
+
+---
+
+## Controls
+
+| Key | Action |
+|------|--------|
+| ↑ | Move Up |
+| ↓ | Move Down |
+| ← | Move Left |
+| → | Move Right |
+
+---
+
+## What I Learned
+
+Working on this project helped me gain practical experience with:
+
+- Object-Oriented Programming (OOP)
+- Game loops
+- Event handling
+- Keyboard input
+- Collision detection
+- Organizing a Python project into multiple files
+- Debugging and improving program logic
+
+---
+
+## Future Improvements
+
+Some features I would like to add in the future include:
+
+- High score tracking
+- Multiple difficulty levels
+- Sound effects and background music
+- Pause and restart functionality
+- Improved UI and animations
+
+---
+
+## Screenshot
+
+A gameplay screenshot will be added here soon.
+
+---
+
+## About
+
+This project was built as part of my learning journey in Python. My goal was to apply programming concepts by building a complete, interactive application while writing clean and maintainable code.
