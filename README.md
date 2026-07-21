@@ -88,12 +88,6 @@ Some features I would like to add in the future include:
 
 ---
 
-## Screenshot
-
-A gameplay screenshot will be added here soon.
-
----
-
 ## About
 
 This project was built as part of my learning journey in Python. My goal was to apply programming concepts by building a complete, interactive application while writing clean and maintainable code.
